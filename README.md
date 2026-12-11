@@ -51,3 +51,10 @@ Result
 
 
 Thus, the regulated power supply was simulated using LTspice. The output waveform at each stage was observed and analysed, and a stable regulated DC output was obtained at the load. 
+
+
+## Simulation output
+
+### Regulated power-supply output
+
+![Bridge rectifier and filtered DC output from LTspice](results/power-supply-output.png)
